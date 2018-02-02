@@ -24,10 +24,10 @@ Sometimes he delegates the team selection to someone else (often me!) and they t
 02/01/2018
 "The typical model for fitting pairwise correlations like these to observed data is "Logistic regression" .. the same as least-squares but using a probability model linked to hidden variables with correlated gaussian distributions.
 Suppose then, a vector **v** being 0's for Team A and 1's for team B ..
-Then modelled probability of winning is related to **v**TA**v** - (1-**v**)TA(1-**v**) where 1 is the vector of all 1's
+Then modelled probability of winning is related to **v**<sup>T</sup>A**v** - (1-**v**)<sup>T</sup>A(1-**v**) where 1 is the vector of all 1's
  .. i.e. to a-priori minimise bias we want to assign players so that approaches zero
 Unfortunately I don't know of a neat way to compute balanced subsets, in fact in most cases there are several combinations that get pretty close.
-The simple `take turns choosing` idea is quick (a so called "greedy algorithm" .. step-wise best moves) but has no guarantees to be fair and ( looking at the attached ) it often gives far from optimal results in the general case.
+The simple \`take turns choosing\` idea is quick (a so called "greedy algorithm" .. step-wise best moves) but has no guarantees to be fair and ( looking at the attached ) it often gives far from optimal results in the general case.
 If we assume players in your group are of comparable strength .. i.e. diagonal elements of A are quite near "1 average player" value.
 Heuristically I'd expect covariances (off-diagonals) to be mostly near zero and in the range +0.5 to -0.25 because the combined strength of two players should not exceed that of three players nor be below 1.5 players.
 The attached spreadsheet shows all possible combinations splitting 12 people between two teams of 6.
